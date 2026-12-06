@@ -1,15 +1,3 @@
-"""
-Persistence layer. SQLite chosen deliberately over a JSON file dump --
-you listed SQL as a skill on your resume with zero project evidence.
-This patches that gap directly: real schema, real foreign keys, a real
-join query, not just save()/load() into a dict.
-
-If asked "why SQLite and not Postgres/MySQL": zero setup, file-based,
-fine for a single-user CLI tool -- but the schema/queries are standard
-SQL and would port to Postgres with almost no changes. Say exactly this
-if asked; don't pretend SQLite was some deep architectural decision.
-"""
-
 import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
